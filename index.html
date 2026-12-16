@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oracular Product Guides</title>
+  <meta name="description" content="User guides for Oracular's products for Blue Yonder WMS.">
+  <style>
+    :root { color-scheme: light dark; --bg:#ffffff; --fg:#111827; --muted:#4b5563; --card:#f9fafb; --line:#e5e7eb; --accent:#2563eb; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0b0f17; --fg:#f3f4f6; --muted:#9ca3af; --card:#111827; --line:#1f2937; --accent:#60a5fa; } }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+    main { max-width:1080px; margin:0 auto; padding:56px 24px 72px; }
+    header h1 { margin:0 0 8px; font-size:2rem; letter-spacing:-0.01em; }
+    header p { margin:0 0 40px; color:var(--muted); max-width:60ch; }
+    .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
+    .card { display:block; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card); color:inherit; text-decoration:none; transition:border-color .15s, transform .15s; }
+    a.card:hover, a.card:focus-visible { border-color:var(--accent); transform:translateY(-1px); outline:none; }
+    .card h2 { margin:0 0 6px; font-size:1.1rem; }
+    .card p { margin:0; color:var(--muted); font-size:.95rem; }
+    .soon { opacity:.7; }
+    .tag { display:inline-block; margin-top:12px; font-size:.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+    footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Oracular Product Guides</h1>
+      <p>User guides for Oracular's products for Blue Yonder WMS. Choose a product to open its guide.</p>
+    </header>
+    <nav class="grid" aria-label="Product guides">
+      <div class="card soon" aria-disabled="true">
+        <h2>Smart IDE</h2>
+        <p>The web and desktop IDE for MOCA: query editor, connections, autocomplete and the AI assistant.</p>
+        <span class="tag">Coming soon</span>
+      </div>
+      <a class="card" href="/mocaclient/">
+        <h2>MOCA Client</h2>
+        <p>A simple, intuitive client for MOCA, with built-in change management.</p>
+      </a>
+      <a class="card" href="/smartai/">
+        <h2>SmartForge</h2>
+        <p>An enterprise intelligence layer: ask in natural language, get live data and actions.</p>
+      </a>
+      <a class="card" href="/smartviu/">
+        <h2>SmartViu</h2>
+        <p>No-code, low-code screen development for Blue Yonder WMS users.</p>
+      </a>
+      <a class="card" href="/smartrf/">
+        <h2>Smart RF Plus</h2>
+        <p>Taking your RF screens to the next level.</p>
+      </a>
+      <a class="card" href="/smartdevops/">
+        <h2>Smart DevOps</h2>
+        <p>Manage development changes in Blue Yonder environments with confidence.</p>
+      </a>
+      <a class="card" href="/smartruleengine/">
+        <h2>Smart Rule Engine</h2>
+        <p>Define business logic with configurable rules instead of code.</p>
+      </a>
+      <a class="card" href="/smartdashboard/">
+        <h2>Smart Dashboard</h2>
+        <p>Turn uploaded XML and JSON into dashboards.</p>
+      </a>
+      <a class="card" href="/smartapps/">
+        <h2>Smart Apps</h2>
+        <p>Licensing, user profiles and internal applications in one place.</p>
+      </a>
+      <a class="card" href="/autest/">
+        <h2>AuTest</h2>
+        <p>Automated testing for Blue Yonder WMS, from data to screen verification.</p>
+      </a>
+      <a class="card" href="/warehousemigrator/">
+        <h2>Warehouse Migrator</h2>
+        <p>Simplify complex data workflows and migrations.</p>
+      </a>
+      <a class="card" href="/oogy/">
+        <h2>OOGy</h2>
+        <p>Oracular Open Gateway: standard HTTP APIs to the MOCA layer.</p>
+      </a>
+    </nav>
+    <footer>&copy; Oracular IS, LLC</footer>
+  </main>
+</body>
+</html>
