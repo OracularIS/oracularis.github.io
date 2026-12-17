@@ -3,83 +3,198 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oracular Product Guides</title>
-  <meta name="description" content="User guides for Oracular's products for Blue Yonder WMS.">
-  <style>
-    :root { color-scheme: light dark; --bg:#ffffff; --fg:#111827; --muted:#4b5563; --card:#f9fafb; --line:#e5e7eb; --accent:#2563eb; }
-    @media (prefers-color-scheme: dark) { :root { --bg:#0b0f17; --fg:#f3f4f6; --muted:#9ca3af; --card:#111827; --line:#1f2937; --accent:#60a5fa; } }
-    * { box-sizing: border-box; }
-    body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
-    main { max-width:1080px; margin:0 auto; padding:56px 24px 72px; }
-    header h1 { margin:0 0 8px; font-size:2rem; letter-spacing:-0.01em; }
-    header p { margin:0 0 40px; color:var(--muted); max-width:60ch; }
-    .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
-    .card { display:block; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card); color:inherit; text-decoration:none; transition:border-color .15s, transform .15s; }
-    a.card:hover, a.card:focus-visible { border-color:var(--accent); transform:translateY(-1px); outline:none; }
-    .card h2 { margin:0 0 6px; font-size:1.1rem; }
-    .card p { margin:0; color:var(--muted); font-size:.95rem; }
-    .soon { opacity:.7; }
-    .tag { display:inline-block; margin-top:12px; font-size:.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
-    footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
-  </style>
+  <meta name="color-scheme" content="light dark">
+  <title>Smart IS Product Guides</title>
+  <meta name="description" content="User guides for the Smart IS products for Blue Yonder WMS: set up, use and manage each one.">
+  <link rel="icon" href="logos/smartide.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="filter.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#guides">Skip to the guides</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Smart IS product guides, home"><img src="logos/smart-is.png" alt="Smart IS" width="152" height="32"><span class="docs">Docs</span></a>
+      <nav aria-label="Smart IS"><a href="https://www.smart-is.com/what-we-do/smart-product/">Products</a><a href="https://www.smart-is.com/contact/">Contact</a><a href="https://www.smart-is.com/">smart-is.com</a></nav>
+    </div>
+  </header>
   <main>
-    <header>
-      <h1>Oracular Product Guides</h1>
-      <p>User guides for Oracular's products for Blue Yonder WMS. Choose a product to open its guide.</p>
-    </header>
-    <nav class="grid" aria-label="Product guides">
-      <a class="card" href="/smartide/">
-        <h2>Smart IDE</h2>
-        <p>The web and desktop IDE for MOCA: query editor, connections, autocomplete and the AI assistant.</p>
-      </a>
-      <a class="card" href="/mocaclient/">
-        <h2>MOCA Client</h2>
-        <p>A simple, intuitive client for MOCA, with built-in change management.</p>
-      </a>
-      <a class="card" href="/smartai/">
-        <h2>SmartForge</h2>
-        <p>An enterprise intelligence layer: ask in natural language, get live data and actions.</p>
-      </a>
-      <a class="card" href="/smartviu/">
-        <h2>SmartViu</h2>
-        <p>No-code, low-code screen development for Blue Yonder WMS users.</p>
-      </a>
-      <a class="card" href="/smartrf/">
-        <h2>Smart RF Plus</h2>
-        <p>Taking your RF screens to the next level.</p>
-      </a>
-      <a class="card" href="/smartdevops/">
-        <h2>Smart DevOps</h2>
-        <p>Manage development changes in Blue Yonder environments with confidence.</p>
-      </a>
-      <a class="card" href="/smartruleengine/">
-        <h2>Smart Rule Engine</h2>
-        <p>Define business logic with configurable rules instead of code.</p>
-      </a>
-      <a class="card" href="/smartdashboard/">
-        <h2>Smart Dashboard</h2>
-        <p>Turn uploaded XML and JSON into dashboards.</p>
-      </a>
-      <a class="card" href="/smartapps/">
-        <h2>Smart Apps</h2>
-        <p>Licensing, user profiles and internal applications in one place.</p>
-      </a>
-      <a class="card" href="/autest/">
-        <h2>AuTest</h2>
-        <p>Automated testing for Blue Yonder WMS, from data to screen verification.</p>
-      </a>
-      <a class="card" href="/warehousemigrator/">
-        <h2>Warehouse Migrator</h2>
-        <p>Simplify complex data workflows and migrations.</p>
-      </a>
-      <a class="card" href="/oogy/">
-        <h2>OOGy</h2>
-        <p>Oracular Open Gateway: standard HTTP APIs to the MOCA layer.</p>
-      </a>
-    </nav>
-    <footer>&copy; Oracular IS, LLC</footer>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Smart IS documentation</p>
+          <h1>Product guides for Blue Yonder WMS</h1>
+          <p class="lead">Purpose-built tools that help teams reduce manual effort, improve visibility, and get more value from their Blue Yonder investment. Pick a product to learn how to set it up and use it.</p>
+          <label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="q" type="search" placeholder="Find a product guide (12 guides)" autocomplete="off" aria-label="Find a product guide" aria-controls="guides">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <ul class="badges" aria-label="About Smart IS">
+            <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Official Blue Yonder Partner</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Blue Yonder Certified</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>30+ Years Experience</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <a href="/smartide/">
+            <picture>
+              <source srcset="images/smartide-query-results.dark.webp" media="(prefers-color-scheme: dark)">
+              <img src="images/smartide-query-results.webp" alt="Smart IDE running a MOCA query, with its results in a grid" width="1280" height="800" fetchpriority="high">
+            </picture>
+          </a>
+          <figcaption>Smart IDE: the web and desktop IDE for MOCA</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="start wrap" aria-labelledby="start-title">
+      <h2 id="start-title">New to Smart IDE? Start here</h2>
+      <ol>
+        <li><a class="step" href="/smartide/tutorials/sign-in-and-choose-a-tenant/"><span class="num">1</span><span class="name">Sign in and choose a tenant</span><span class="text">Sign in to MOCA Client for the first time with your organization account and pick the tenant you work in.</span></a></li>
+        <li><a class="step" href="/smartide/tutorials/first-connection-and-query/"><span class="num">2</span><span class="name">Your first connection and query</span><span class="text">Add a connection to your MOCA server, connect to it and run a query, from start to finish.</span></a></li>
+        <li><a class="step" href="/smartide/how-to/install-the-agent/"><span class="num">3</span><span class="name">Install the agent</span><span class="text">Download the local agent and install it for yourself, with no administrator rights, and keep it up to date.</span></a></li>
+      </ol>
+    </section>
+
+    <div class="wrap groups" id="guides">
+      <section class="group" aria-labelledby="g-develop-test-and-deploy">
+        <div class="ghead"><h2 id="g-develop-test-and-deploy">Develop, test and deploy</h2><p>Work with MOCA, test changes and move them between environments.</p></div>
+        <div class="grid">
+        <a class="card" href="/smartide/" data-search="smart ide the web and desktop ide for moca: query editor, connections, autocomplete and the ai assistant.">
+          <span class="plate mark"><img src="logos/smartide.svg" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart IDE <span class="tag">Start here</span></span>
+          <span class="text">The web and desktop IDE for MOCA: query editor, connections, autocomplete and the AI assistant.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/mocaclient/" data-search="moca client a simple, intuitive client for moca with built-in change management, for development, prototyping and troubleshooting.">
+          <span class="plate"><img src="logos/mocaclient.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">MOCA Client</span>
+          <span class="text">A simple, intuitive client for MOCA with built-in change management, for development, prototyping and troubleshooting.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/autest/" data-search="autest automated moca, web and rf tests, from data set-up to screen verification.">
+          <span class="plate mark"><img src="logos/autest.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">AuTest</span>
+          <span class="text">Automated MOCA, web and RF tests, from data set-up to screen verification.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/smartdevops/" data-search="smart devops manage development changes in blue yonder environments with confidence.">
+          <span class="plate"><img src="logos/smartdevops.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart DevOps</span>
+          <span class="text">Manage development changes in Blue Yonder environments with confidence.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/oogy/" data-search="oogy oracular open gateway: standard http apis to the moca layer for in-house and third-party systems.">
+          <span class="plate"><img src="logos/oogy.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">OOGy</span>
+          <span class="text">Oracular Open Gateway: standard HTTP APIs to the MOCA layer for in-house and third-party systems.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        </div>
+      </section>
+      <section class="group" aria-labelledby="g-screens-rf-and-dashboards">
+        <div class="ghead"><h2 id="g-screens-rf-and-dashboards">Screens, RF and dashboards</h2><p>Build the screens and views warehouse users work in.</p></div>
+        <div class="grid">
+        <a class="card" href="/smartviu/" data-search="smartviu no-code, low-code screen development for blue yonder wms, without page builder or ddas.">
+          <span class="plate"><img src="logos/smartviu.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">SmartViu</span>
+          <span class="text">No-code, low-code screen development for Blue Yonder WMS, without Page Builder or DDAs.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/smartrf/" data-search="smart rf plus taking your rf screens to the next level.">
+          <span class="plate"><img src="logos/smartrf.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart RF Plus</span>
+          <span class="text">Taking your RF screens to the next level.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/smartdashboard/" data-search="smart dashboard turn uploaded xml and json into dashboards, with secure multi-tenant access.">
+          <span class="plate mark"><img src="logos/smartdashboard.svg" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart Dashboard</span>
+          <span class="text">Turn uploaded XML and JSON into dashboards, with secure multi-tenant access.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        </div>
+      </section>
+      <section class="group" aria-labelledby="g-ai-rules-and-data">
+        <div class="ghead"><h2 id="g-ai-rules-and-data">AI, rules and data</h2><p>Automate decisions and move data.</p></div>
+        <div class="grid">
+        <a class="card" href="/smartai/" data-search="smartforge one ai-powered platform to connect your data, manage business logic and run operations.">
+          <span class="plate mark"><img src="logos/smartforge.svg" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">SmartForge</span>
+          <span class="text">One AI-powered platform to connect your data, manage business logic and run operations.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/smartruleengine/" data-search="smart rule engine define the rules. let the system do the rest.">
+          <span class="plate"><img src="logos/smartruleengine.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart Rule Engine</span>
+          <span class="text">Define the rules. Let the system do the rest.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="card" href="/warehousemigrator/" data-search="warehouse migrator simplify complex data workflows and migrations.">
+          <span class="plate"><img src="logos/warehousemigrator.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Warehouse Migrator</span>
+          <span class="text">Simplify complex data workflows and migrations.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        </div>
+      </section>
+      <section class="group" aria-labelledby="g-account-and-licensing">
+        <div class="ghead"><h2 id="g-account-and-licensing">Account and licensing</h2></div>
+        <div class="grid">
+        <a class="card" href="/smartapps/" data-search="smart apps licensing, user profiles and internal applications in one place.">
+          <span class="plate"><img src="logos/smartapps.png" alt="" loading="lazy" decoding="async"></span>
+          <span class="name">Smart Apps</span>
+          <span class="text">Licensing, user profiles and internal applications in one place.</span>
+          <span class="go">Open guide <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        </div>
+      </section>
+      <p id="none" role="status" hidden>No guide matches. Try another product name.</p>
+    </div>
+
+    <section class="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2>Built Around Long-Term Partnership</h2>
+          <p>For more than 30 years, Smart IS has helped enterprises modernize, optimize, and support mission-critical warehouse and supply chain operations.</p>
+        </div>
+        <ul>
+          <li><strong>Follow-the-Sun Support</strong><span>24/7 coverage across global time zones with dedicated Service Delivery Lead and Customer Success Manager.</span></li>
+          <li><strong>Products shaped by real experience</strong><span>Our products are forged from thousands of hours of hands-on implementation, upgrade cycles, and post-launch support — built to solve actual challenges.</span></li>
+          <li><strong>Flexible solutions that fit</strong><span>Seamlessly integrate into your existing BY ecosystem without forklift changes — adapt and scale at your own pace.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta wrap">
+      <div>
+        <h2>Let&#39;s Talk</h2>
+        <p>Have a project in mind or need expert guidance?</p>
+      </div>
+      <a class="button" href="https://www.smart-is.com/contact/">Talk to our Experts <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </section>
   </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <img src="logos/smart-is.png" alt="Smart IS" width="152" height="32" loading="lazy">
+        <p>A WMS toolset engineered to excel, powered by a legacy forged over three decades of R&amp;D.</p>
+        <address>
+          <a href="mailto:info@smart-is.com">info@smart-is.com</a><br>
+          <a href="tel:+19203030470">+1 920 303 0470</a><br>
+          1302 S Main ST, Oshkosh, WI 54902-6518
+        </address>
+      </div>
+      <nav aria-label="Products"><h2>Products</h2><a href="https://www.smart-is.com/what-we-do/smart-product/">All products</a><a href="https://www.smart-is.com/by-services/">Services</a><a href="https://www.smart-is.com/what-we-do/managed-services/">Managed Services</a></nav>
+      <nav aria-label="Company"><h2>Company</h2><a href="https://www.smart-is.com/about-us/who-we-are/">Who We Are</a><a href="https://www.smart-is.com/locations/">Locations</a><a href="https://www.smart-is.com/join-us-become-a-smartian/">Join Us</a><a href="https://www.smart-is.com/contact/">Contact Us</a></nav>
+      <nav aria-label="Resources"><h2>Resources</h2><a href="https://www.smart-is.com/news/blog/">Blog</a><a href="https://www.smart-is.com/news/whitepapers/">White Papers</a><a href="https://www.smart-is.com/news/casestudies/">Case Studies</a><a href="https://www.linkedin.com/company/smartisintl/">LinkedIn</a></nav>
+    </div>
+    <div class="wrap legal">
+      <span>&copy; 2026 Oracular IS, LLC</span>
+      <span><a href="https://www.smart-is.com/privacy-policy">Privacy Policy</a><a href="https://www.smart-is.com/terms-conditions">Terms and Conditions</a></span>
+    </div>
+  </footer>
 </body>
 </html>
