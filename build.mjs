@@ -16,6 +16,10 @@ const check = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" strok
 const arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const search = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
 
+// The Smart IS logo: ink letters on the light theme, the original white ones on the dark theme.
+const logo = (lazy = '') =>
+  `<picture><source srcset="${needFile('logos/smart-is.png', 'Smart IS logo')}" media="(prefers-color-scheme: dark)"><img src="${needFile('logos/smart-is-ink.png', 'Smart IS logo')}" alt="Smart IS" width="152" height="32"${lazy}></picture>`;
+
 const ids = new Set();
 const card = (g) => {
   if (ids.has(g.id)) problems.push(`guide "${g.id}" is listed twice`);
@@ -53,8 +57,8 @@ const html = `<!DOCTYPE html>
   <a class="skip" href="#guides">Skip to the guides</a>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="/" aria-label="Smart IS product guides, home"><img src="logos/smart-is.png" alt="Smart IS" width="152" height="32"><span class="docs">Docs</span></a>
-      <nav aria-label="Smart IS"><a href="https://www.smart-is.com/what-we-do/smart-product/">Products</a><a href="https://www.smart-is.com/contact/">Contact</a><a href="https://www.smart-is.com/">smart-is.com</a></nav>
+      <a class="brand" href="/" aria-label="Smart IS product guides, home">${logo()}<span class="docs">Docs</span></a>
+      <nav aria-label="Site"><a href="#guides">Guides</a><a href="https://www.smart-is.com/contact/">Contact us</a><a class="site-link" href="https://www.smart-is.com/">Visit Smart IS<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h6v6M10 2 3 9"/></svg></a></nav>
     </div>
   </header>
   <main>
@@ -129,7 +133,7 @@ ${d.groups
   <footer class="foot">
     <div class="wrap foot-grid">
       <div class="foot-brand">
-        <img src="logos/smart-is.png" alt="Smart IS" width="152" height="32" loading="lazy">
+        ${logo(' loading="lazy"')}
         <p>${esc(footer.tagline)}</p>
         <address>
           <a href="mailto:${esc(footer.contact.email)}">${esc(footer.contact.email)}</a><br>
