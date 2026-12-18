@@ -1,10 +1,10 @@
 {
   "title": "Smart IS Product Guides",
-  "description": "User guides for the Smart IS products for Blue Yonder WMS: set up, use and manage each one.",
+  "description": "User guides for the products Smart IS builds: set up, use and manage each one.",
   "hero": {
     "eyebrow": "Smart IS documentation",
-    "title": "Product guides for Blue Yonder WMS",
-    "lead": "Purpose-built tools that help teams reduce manual effort, improve visibility, and get more value from their Blue Yonder investment. Pick a product to learn how to set it up and use it.",
+    "title": "Smart IS product guides",
+    "lead": "Everything you need to set up, use and manage Smart IS products. Pick a product to get started.",
     "badges": ["Official Blue Yonder Partner", "Blue Yonder Certified", "30+ Years Experience"],
     "shot": {
       "guide": "smartide",
@@ -30,7 +30,7 @@
         { "id": "smartide", "name": "Smart IDE", "logo": "logos/smartide.svg", "shape": "mark", "text": "The web and desktop IDE for MOCA: query editor, connections, autocomplete and the AI assistant.", "tag": "Start here" },
         { "id": "mocaclient", "name": "MOCA Client", "logo": "logos/mocaclient.png", "text": "A simple, intuitive client for MOCA with built-in change management, for development, prototyping and troubleshooting." },
         { "id": "autest", "name": "AuTest", "logo": "logos/autest.png", "shape": "mark", "text": "Automated MOCA, web and RF tests, from data set-up to screen verification." },
-        { "id": "smartdevops", "name": "Smart DevOps", "logo": "logos/smartdevops.png", "text": "Manage development changes in Blue Yonder environments with confidence." },
+        { "id": "smartdevops", "name": "Smart DevOps", "logo": "logos/smartdevops.png", "text": "Manage development changes across your environments with confidence." },
         { "id": "oogy", "name": "OOGy", "logo": "logos/oogy.png", "text": "Oracular Open Gateway: standard HTTP APIs to the MOCA layer for in-house and third-party systems." }
       ]
     },
@@ -38,7 +38,7 @@
       "title": "Screens, RF and dashboards",
       "blurb": "Build the screens and views warehouse users work in.",
       "guides": [
-        { "id": "smartviu", "name": "SmartViu", "logo": "logos/smartviu.png", "text": "No-code, low-code screen development for Blue Yonder WMS, without Page Builder or DDAs." },
+        { "id": "smartviu", "name": "SmartViu", "logo": "logos/smartviu.png", "text": "No-code, low-code screen development, without Page Builder or DDAs." },
         { "id": "smartrf", "name": "Smart RF Plus", "logo": "logos/smartrf.png", "text": "Taking your RF screens to the next level." },
         { "id": "smartdashboard", "name": "Smart Dashboard", "logo": "logos/smartdashboard.svg", "shape": "mark", "text": "Turn uploaded XML and JSON into dashboards, with secure multi-tenant access." }
       ]
@@ -76,6 +76,9 @@
   },
   "footer": {
     "tagline": "A WMS toolset engineered to excel, powered by a legacy forged over three decades of R&D.",
+    "notice": "Smart IS International is a tradename of Oracular IS LLC",
+    "copyright": "Copyright © {year} Smart IS International. All Rights Reserved.",
+    "trademarks": "Microsoft is a registered trademark of Microsoft Corporation Oracle, JD Edwards and Peoplesoft are registered trademarks of Oracle Corporation. Blue Yonder is a registered trademark of Blue Yonder Group Incorporated. All trademarks are property of their respective owners.",
     "company": "Oracular IS, LLC",
     "contact": {
       "email": "info@smart-is.com",

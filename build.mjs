@@ -146,9 +146,10 @@ ${d.groups
         .join('\n      ')}
     </div>
     <div class="wrap legal">
-      <span>&copy; ${new Date().getFullYear()} ${esc(footer.company)}</span>
+      <span>${esc(footer.copyright.replace('{year}', String(new Date().getFullYear())))} ${esc(footer.notice)}</span>
       <span>${footer.legal.map((l) => `<a href="${esc(l.href)}">${esc(l.text)}</a>`).join('')}</span>
     </div>
+    <p class="wrap trademarks">${esc(footer.trademarks)}</p>
   </footer>
 </body>
 </html>

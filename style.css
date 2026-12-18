@@ -715,3 +715,11 @@ kbd {
     transform: none;
   }
 }
+
+/* The trademark line, as on smart-is.com. */
+.foot .trademarks {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--subtle);
+}
