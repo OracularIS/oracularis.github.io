@@ -28,7 +28,7 @@
       "blurb": "Work with MOCA, test changes and move them between environments.",
       "guides": [
         { "id": "smartide", "name": "Smart IDE", "logo": "logos/smartide.svg", "shape": "mark", "text": "The web and desktop IDE for MOCA: query editor, connections, autocomplete and the AI assistant.", "tag": "Start here" },
-        { "id": "mocaclient", "name": "MOCA Client", "logo": "logos/mocaclient.png", "text": "A simple, intuitive client for MOCA with built-in change management, for development, prototyping and troubleshooting." },
+        { "id": "mocaclient", "name": "MOCA Client", "logo": "logos/mocaclient.png", "text": "A client for MOCA with built-in change management, for development, prototyping and troubleshooting." },
         { "id": "autest", "name": "AuTest", "logo": "logos/autest.png", "shape": "mark", "text": "Automated MOCA, web and RF tests, from data set-up to screen verification." },
         { "id": "smartdevops", "name": "Smart DevOps", "logo": "logos/smartdevops.png", "text": "Manage development changes across your environments with confidence." },
         { "id": "oogy", "name": "OOGy", "logo": "logos/oogy.png", "text": "Oracular Open Gateway: standard HTTP APIs to the MOCA layer for in-house and third-party systems." }
@@ -39,7 +39,7 @@
       "blurb": "Build the screens and views warehouse users work in.",
       "guides": [
         { "id": "smartviu", "name": "SmartViu", "logo": "logos/smartviu.png", "text": "No-code, low-code screen development, without Page Builder or DDAs." },
-        { "id": "smartrf", "name": "Smart RF Plus", "logo": "logos/smartrf.png", "text": "Taking your RF screens to the next level." },
+        { "id": "smartrf", "name": "Smart RF Plus", "logo": "logos/smartrf.png", "text": "Better RF screens for the people on your warehouse floor." },
         { "id": "smartdashboard", "name": "Smart Dashboard", "logo": "logos/smartdashboard.svg", "shape": "mark", "text": "Turn uploaded XML and JSON into dashboards, with secure multi-tenant access." }
       ]
     },
@@ -47,9 +47,9 @@
       "title": "AI, rules and data",
       "blurb": "Automate decisions and move data.",
       "guides": [
-        { "id": "smartai", "name": "SmartForge", "logo": "logos/smartforge.svg", "shape": "mark", "text": "One AI-powered platform to connect your data, manage business logic and run operations." },
-        { "id": "smartruleengine", "name": "Smart Rule Engine", "logo": "logos/smartruleengine.png", "text": "Define the rules. Let the system do the rest." },
-        { "id": "warehousemigrator", "name": "Warehouse Migrator", "logo": "logos/warehousemigrator.png", "text": "Simplify complex data workflows and migrations." }
+        { "id": "smartai", "name": "SmartForge", "logo": "logos/smartforge.svg", "shape": "mark", "text": "Connect your data, manage business logic and run operations with AI, in one place." },
+        { "id": "smartruleengine", "name": "Smart Rule Engine", "logo": "logos/smartruleengine.png", "text": "Set up business rules once and let the system apply them." },
+        { "id": "warehousemigrator", "name": "Warehouse Migrator", "logo": "logos/warehousemigrator.png", "text": "Move and transform warehouse data between systems." }
       ]
     },
     {
@@ -61,21 +61,21 @@
     }
   ],
   "about": {
-    "title": "Built Around Long-Term Partnership",
-    "text": "For more than 30 years, Smart IS has helped enterprises modernize, optimize, and support mission-critical warehouse and supply chain operations.",
+    "title": "Long-term partners",
+    "text": "For more than 30 years, Smart IS has helped companies run and improve their warehouse and supply chain operations.",
     "points": [
-      { "title": "Follow-the-Sun Support", "text": "24/7 coverage across global time zones with dedicated Service Delivery Lead and Customer Success Manager." },
-      { "title": "Products shaped by real experience", "text": "Our products are forged from thousands of hours of hands-on implementation, upgrade cycles, and post-launch support — built to solve actual challenges." },
-      { "title": "Flexible solutions that fit", "text": "Seamlessly integrate into your existing BY ecosystem without forklift changes — adapt and scale at your own pace." }
+      { "title": "Follow-the-Sun Support", "text": "Support around the clock, across time zones, with a named service delivery lead and customer success manager." },
+      { "title": "Products shaped by real experience", "text": "Our products come from thousands of hours of hands-on implementation, upgrade and support work, and solve problems teams actually face." },
+      { "title": "Fits what you have", "text": "They fit into your existing BY ecosystem without major changes, so you can adapt and grow at your own pace." }
     ]
   },
   "cta": {
-    "title": "Let's Talk",
-    "text": "Have a project in mind or need expert guidance?",
-    "button": { "text": "Talk to our Experts", "href": "https://www.smart-is.com/contact/" }
+    "title": "Talk to us",
+    "text": "Have a project in mind, or a question about a product?",
+    "button": { "text": "Contact us", "href": "https://www.smart-is.com/contact/" }
   },
   "footer": {
-    "tagline": "A WMS toolset engineered to excel, powered by a legacy forged over three decades of R&D.",
+    "tagline": "WMS tools built on more than thirty years of experience.",
     "notice": "Smart IS International is a tradename of Oracular IS LLC",
     "copyright": "Copyright © {year} Smart IS International. All Rights Reserved.",
     "trademarks": "Microsoft is a registered trademark of Microsoft Corporation Oracle, JD Edwards and Peoplesoft are registered trademarks of Oracle Corporation. Blue Yonder is a registered trademark of Blue Yonder Group Incorporated. All trademarks are property of their respective owners.",
